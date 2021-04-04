@@ -55,4 +55,7 @@ https://pubmed.ncbi.nlm.nih.gov/32691660/
 * Повинно бути розроблено програмний продукт та низка текстових документів.
 
 ## Опис джерела даних
-Дані проекту можуть знаходитись у файлах в форматах API або як база даних чи файл pdf
+Для виконання проєкту було вирішено скористатися даними за посиланням https://data.world/informatics-edu/diabetes-prediction. Там міститься загальна інформація про пацієнта: незмінні (non-modifiable) та змінні (modifiable) фактори ризику (risk factors), а також клінічні покази (clinical variables). Ця інформація необхідна для діагностики гіпертонії та цукрового діабету типу 2. 
+Показники пацієнтів наведено в таблицях. 
+![](https://journals.sagepub.com/na101/home/literatum/publisher/sage/journals/content/jhib/2020/jhib_26_4/1460458220937095/20201214/images/large/10.1177_1460458220937095-table1.jpeg)
+![](https://journals.sagepub.com/na101/home/literatum/publisher/sage/journals/content/jhib/2020/jhib_26_4/1460458220937095/20201214/images/large/10.1177_1460458220937095-table2.jpeg)
