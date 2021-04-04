@@ -11,37 +11,6 @@
 * Цукровий діабет типу 2(DMT2)
 * Метаболічний синдром(MS)
 
-Для встановлення попереднього діагнозу використовуватимуться різні показники для тієї чи іншої хвороби. Ці показники будуть оброблені, після чого можна отримати припущення щодо захворювання та рекомендації щодо подальших дій.
-
-Дані про хворобу, які забезпечують її надійну діагностику взято із наукової статті "Development of an expert system for pre-diagnosis of hypertension, diabetes mellitus type 2 and metabolic syndrome", Claudio Urrea, Alexis Mignogna, First Published July 21, 2020 
-https://pubmed.ncbi.nlm.nih.gov/32691660/
-
-Дані для діагностування артеріальної гіпертензії (АН):
-
-![Дані для діагностування артеріальної гіпертензії (АН):](https://journals.sagepub.com/na101/home/literatum/publisher/sage/journals/content/jhib/2020/jhib_26_4/1460458220937095/20201214/images/medium/10.1177_1460458220937095-table1.gif)
-
-Дані для діагностування цукрового діабету типу 2 (DMT2):
-
-![Дані для діагностування цукрового діабету типу 2 (DMT2):](https://journals.sagepub.com/na101/home/literatum/publisher/sage/journals/content/jhib/2020/jhib_26_4/1460458220937095/20201214/images/medium/10.1177_1460458220937095-table2.gif)
-
-Дані для діагностування метаболічного синдрому (MS):
-
-![Дані для діагностування метаболічного синдрому (MS):](https://journals.sagepub.com/na101/home/literatum/publisher/sage/journals/content/jhib/2020/jhib_26_4/1460458220937095/20201214/images/medium/10.1177_1460458220937095-table3.gif)
-
-Джерела даних, що використовуються, є наступними:
-1. Клінічні змінні
-Клінічні змінні - це показники, отримані за допомогою відомих медичних процедур. Для побудови алгоритмів клінічні змінні є наступними:
-Для АГ: рівні артеріального тиску
-Для DMT2: рівень цукру в крові або глікемія
-2. Критерії діагностики
-У цьому розділі діагностичні критерії обираються шляхом асоціювання RF із клінічними змінними на основі літератури, доступної для гіпертонії, DMT2 та MS. Для гіпертонії використовуються критерії Всесвітньої організації охорони здоров'я (1), для DMT2 - критерії Світової організації охорони здоров'я (2), а для MS використовуються Альберті та Зіммет (3).
-Всі ці критерії базуються на стандартах ВООЗ.
-
-(1) World Health Organization (WHO) . Plan de acción mundial para la prevención y el control de las Enfermedades No Transmisibles 2013-2020, http://www.who.int/cardiovascular_diseases/15032013_updated_revised_draft_action_plan_spanish.pdf 
-(2) World Health Organization (WHO) . Non-communicable diseases country profiles, 2018, https://www.who.int/nmh/publications/ncd-profiles-2018/en/
-(3) Zimmet, P, Magliano, D, Matsuzawa, Y, et al. The metabolic syndrome: a global public health problem and a new definition. J Atheroscler Thromb 2005; 12(6): 295–300.
-
-
 ## **Вимоги на систему**
 ### Спонсори проекту (Project Sponsors):
 * Івашко Богдан
@@ -68,5 +37,20 @@ https://pubmed.ncbi.nlm.nih.gov/32691660/
 * Повинно бути розроблено програмний продукт та низка текстових документів.
 
 ## Опис джерела даних
-Для виконання проєкту було вирішено скористатися даними за посиланням https://data.world/informatics-edu/diabetes-prediction. Там міститься загальна інформація про пацієнта: незмінні (non-modifiable) та змінні (modifiable) фактори ризику (risk factors), а також клінічні покази (clinical variables). Ця інформація необхідна для діагностики гіпертонії та цукрового діабету типу 2. 
-Показники пацієнтів наведено в таблицях. 
+
+Для встановлення попереднього діагнозу використовуватимуться різні показники для тієї чи іншої хвороби. Їх можна знайти за посиланням https://data.world/informatics-edu/diabetes-prediction. Там міститься загальна інформація про пацієнта: незмінні (non-modifiable) та змінні (modifiable) фактори ризику (risk factors), а також клінічні покази (clinical variables). Ці показники будуть оброблені, після чого можна отримати припущення щодо захворювання та рекомендації щодо подальших дій.
+
+Дані про хворобу, які забезпечують її надійну діагностику взято із наукової статті "Development of an expert system for pre-diagnosis of hypertension, diabetes mellitus type 2 and metabolic syndrome", Claudio Urrea, Alexis Mignogna, First Published July 21, 2020 
+https://pubmed.ncbi.nlm.nih.gov/32691660/
+
+Дані для діагностування артеріальної гіпертензії (АН):
+
+![Дані для діагностування артеріальної гіпертензії (АН):](https://journals.sagepub.com/na101/home/literatum/publisher/sage/journals/content/jhib/2020/jhib_26_4/1460458220937095/20201214/images/medium/10.1177_1460458220937095-table1.gif)
+
+Дані для діагностування цукрового діабету типу 2 (DMT2):
+
+![Дані для діагностування цукрового діабету типу 2 (DMT2):](https://journals.sagepub.com/na101/home/literatum/publisher/sage/journals/content/jhib/2020/jhib_26_4/1460458220937095/20201214/images/medium/10.1177_1460458220937095-table2.gif)
+
+Дані для діагностування метаболічного синдрому (MS):
+
+![Дані для діагностування метаболічного синдрому (MS):](https://journals.sagepub.com/na101/home/literatum/publisher/sage/journals/content/jhib/2020/jhib_26_4/1460458220937095/20201214/images/medium/10.1177_1460458220937095-table3.gif)
