@@ -6,16 +6,19 @@
 
 У загальному випадку типова експертна система включає в себе дві основні підсистеми: базу знань експертної системи і механізм введення-виведення інформації.
 
-Дослідження полягає у створені медичного помічника для встановлення попереднього діагнозу трьох хворіб, а саме:
+Дослідження полягає у створені медичного помічника для встановлення попереднього діагнозу трьох хвороб, а саме:
 * Артеріальна гіпертензія(AH)
 * Цукровий діабет типу 2(DMT2)
 * Метаболічний синдром(MS)
 
 Для встановлення попереднього діагнозу використовуватимуться різні показники для тієї чи іншої хвороби. Ці показники будуть оброблені, після чого можна отримати припущення щодо захворювання та рекомендації щодо подальших дій.
 
-Дані про хворобу, які забезпечують її надійну діагностику взято із наукової статті Development of an expert system for pre-diagnosis of hypertension, diabetes mellitus type 2 and metabolic syndrome, Claudio Urrea, Alexis Mignogna
-First Published July 21, 2020 
+Дані про хворобу, які забезпечують її надійну діагностику взято із наукової статті "Development of an expert system for pre-diagnosis of hypertension, diabetes mellitus type 2 and metabolic syndrome", Claudio Urrea, Alexis Mignogna, First Published July 21, 2020 
+https://pubmed.ncbi.nlm.nih.gov/32691660/
 
+[Дані для діагностування артеріальної гіпертензії (АН):](https://journals.sagepub.com/na101/home/literatum/publisher/sage/journals/content/jhib/2020/jhib_26_4/1460458220937095/20201214/images/medium/10.1177_1460458220937095-table1.gif)
+![Дані для діагностування цукрового діабету типу 2 (DMT2)](https://journals.sagepub.com/na101/home/literatum/publisher/sage/journals/content/jhib/2020/jhib_26_4/1460458220937095/20201214/images/medium/10.1177_1460458220937095-table2.gif)
+![Дані для діагностування метаболічного синдрому (MS)](https://journals.sagepub.com/na101/home/literatum/publisher/sage/journals/content/jhib/2020/jhib_26_4/1460458220937095/20201214/images/medium/10.1177_1460458220937095-table3.gif)
 
 
 ## **Вимоги на систему**
