@@ -17,12 +17,15 @@
 https://pubmed.ncbi.nlm.nih.gov/32691660/
 
 Дані для діагностування артеріальної гіпертензії (АН):
+
 ![Дані для діагностування артеріальної гіпертензії (АН):](https://journals.sagepub.com/na101/home/literatum/publisher/sage/journals/content/jhib/2020/jhib_26_4/1460458220937095/20201214/images/medium/10.1177_1460458220937095-table1.gif)
 
 Дані для діагностування цукрового діабету типу 2 (DMT2):
+
 ![Дані для діагностування цукрового діабету типу 2 (DMT2):](https://journals.sagepub.com/na101/home/literatum/publisher/sage/journals/content/jhib/2020/jhib_26_4/1460458220937095/20201214/images/medium/10.1177_1460458220937095-table2.gif)
 
 Дані для діагностування метаболічного синдрому (MS):
+
 ![Дані для діагностування метаболічного синдрому (MS):](https://journals.sagepub.com/na101/home/literatum/publisher/sage/journals/content/jhib/2020/jhib_26_4/1460458220937095/20201214/images/medium/10.1177_1460458220937095-table3.gif)
 
 
