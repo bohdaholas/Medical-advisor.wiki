@@ -28,6 +28,19 @@ https://pubmed.ncbi.nlm.nih.gov/32691660/
 
 ![Дані для діагностування метаболічного синдрому (MS):](https://journals.sagepub.com/na101/home/literatum/publisher/sage/journals/content/jhib/2020/jhib_26_4/1460458220937095/20201214/images/medium/10.1177_1460458220937095-table3.gif)
 
+Джерела даних, що використовуються, є наступними:
+1. Клінічні змінні
+Клінічні змінні - це показники, отримані за допомогою відомих медичних процедур. Для побудови алгоритмів клінічні змінні є наступними:
+Для АГ: рівні артеріального тиску
+Для DMT2: рівень цукру в крові або глікемія
+2. Критерії діагностики
+У цьому розділі діагностичні критерії обираються шляхом асоціювання RF із клінічними змінними на основі літератури, доступної для гіпертонії, DMT2 та MS. Для гіпертонії використовуються критерії Всесвітньої організації охорони здоров'я (1), для DMT2 - критерії Світової організації охорони здоров'я (2), а для MS використовуються Альберті та Зіммет (3).
+Всі ці критерії базуються на стандартах ВООЗ.
+
+(1) World Health Organization (WHO) . Plan de acción mundial para la prevención y el control de las Enfermedades No Transmisibles 2013-2020, http://www.who.int/cardiovascular_diseases/15032013_updated_revised_draft_action_plan_spanish.pdf 
+(2) World Health Organization (WHO) . Non-communicable diseases country profiles, 2018, https://www.who.int/nmh/publications/ncd-profiles-2018/en/
+(3) Zimmet, P, Magliano, D, Matsuzawa, Y, et al. The metabolic syndrome: a global public health problem and a new definition. J Atheroscler Thromb 2005; 12(6): 295–300.
+
 
 ## **Вимоги на систему**
 ### Спонсори проекту (Project Sponsors):
