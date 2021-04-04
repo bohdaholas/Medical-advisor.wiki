@@ -13,6 +13,9 @@
 
 Для встановлення попереднього діагнозу використовуватимуться різні показники для тієї чи іншої хвороби. Ці показники будуть оброблені, після чого можна отримати припущення щодо захворювання та рекомендації щодо подальших дій.
 
+Дані про хворобу, які забезпечують її надійну діагностику взято із наукової статті Development of an expert system for pre-diagnosis of hypertension, diabetes mellitus type 2 and metabolic syndrome, Claudio Urrea, Alexis Mignogna
+First Published July 21, 2020 
+
 
 
 ## **Вимоги на систему**
