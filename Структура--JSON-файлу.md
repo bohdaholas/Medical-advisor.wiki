@@ -1,4 +1,4 @@
-[                                                                                                                                                                   
+[                                                                                                                                                                                                                                                                                                                                           
  {                                                                                                                                                             
     "text": "What is the pulse rate (not always equals the heart rate)?",                                                                                      
     "laytext": "What is your current pulse rate (Hint: the pulse rate is the count of pulse beats within the minute)?",                                                
@@ -92,6 +92,6 @@
     "subcategory2": "",                                                                                                                                                                                            
     "subcategory3": "",                                                                                                                                                  
     "subcategory4": "",                                                                                                                                                  
-    "IsPatientProvided": true                                                                                                                                     
+    "IsPatientProvided": true                                                                                                                                                                                                                                                                              
   },                                                                                                                                                                 
 ]
